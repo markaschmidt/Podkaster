@@ -1,0 +1,92 @@
+.bar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6) var(--space-11);
+  border-top: 1px solid var(--color-border-panel);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-label);
+  color: var(--color-text-dim);
+  flex-shrink: 0;
+}
+
+.actions {
+  display: grid;
+  flex: 1;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-lg);
+  min-width: 0;
+  text-align: left;
+  transition: background var(--transition-normal), border-color var(--transition-normal);
+}
+
+.btnSetup {
+  background: var(--color-fill-card);
+  border: 1px dashed var(--color-border-input);
+  color: var(--color-text-secondary);
+}
+
+.btnSetup:hover {
+  background: var(--color-fill-card-hover);
+  border-color: var(--color-border-focus);
+}
+
+.btnPublish {
+  background: var(--color-fill-hover-strong);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-text-strong);
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btnText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.btnTitle {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+}
+
+.btnHint {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-faint);
+}
+
+.iconYoutube {
+  flex-shrink: 0;
+  color: #ff0033;
+}
+
+.iconSpotify {
+  flex-shrink: 0;
+  color: #1db954;
+}
+
+.iconTiktok {
+  flex-shrink: 0;
+  color: #fe2c55;
+}
+
+.iconTwitter {
+  flex-shrink: 0;
+  color: #e7e9ea;
+}

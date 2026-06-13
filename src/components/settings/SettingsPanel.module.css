@@ -1,0 +1,149 @@
+.panel {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--space-11) var(--space-12);
+  min-height: 0;
+}
+
+.header {
+  margin-bottom: var(--space-11);
+  max-width: 560px;
+}
+
+.title {
+  margin: 0 0 var(--space-3);
+  font-size: var(--font-size-title-lg);
+  font-weight: var(--font-weight-semibold);
+}
+
+.subtitle {
+  margin: 0;
+  font-size: var(--font-size-ui);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-subtle);
+}
+
+.section {
+  max-width: 640px;
+}
+
+.sectionTitle {
+  margin: 0 0 var(--space-6);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-section);
+  color: var(--color-text-dim);
+}
+
+.card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  margin-bottom: var(--space-5);
+  border-radius: var(--radius-lg);
+  background: var(--color-fill-card);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.cardIcon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  background: var(--color-fill-tag);
+}
+
+.brandIconYoutube {
+  color: #ff0033;
+}
+
+.brandIconSpotify {
+  color: #1db954;
+}
+
+.brandIconTiktok {
+  color: #fe2c55;
+}
+
+.brandIconTwitter {
+  color: #e7e9ea;
+}
+
+.cardBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+
+.cardName {
+  margin: 0;
+  font-size: var(--font-size-ui);
+  font-weight: var(--font-weight-semibold);
+}
+
+.badge {
+  font-size: var(--font-size-xs);
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-sm);
+}
+
+.badgeConnected {
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.15);
+}
+
+.badgeDisconnected {
+  color: var(--color-text-faint);
+  background: var(--color-fill-badge);
+}
+
+.cardDescription {
+  margin: 0;
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-body);
+  color: var(--color-text-subtle);
+}
+
+.cardActions {
+  flex-shrink: 0;
+  align-self: center;
+}
+
+.btnPrimary {
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-inverse);
+  background: var(--color-fill-primary-btn);
+  white-space: nowrap;
+}
+
+.btnPrimary:hover {
+  background: var(--color-fill-primary-btn-hover);
+}
+
+.btnSecondary {
+  padding: var(--space-3) var(--space-6);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-body);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border-input);
+  white-space: nowrap;
+}
+
+.btnSecondary:hover {
+  background: var(--color-fill-hover);
+}

@@ -1,0 +1,6 @@
+.statusBanner {
+  padding: var(--space-4) var(--space-11);
+  font-size: 0.8rem;
+  color: var(--color-text-faint);
+  flex-shrink: 0;
+}

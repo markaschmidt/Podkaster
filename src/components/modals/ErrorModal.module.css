@@ -1,0 +1,51 @@
+.iconWrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: var(--space-1);
+}
+
+.iconError {
+  width: 48px;
+  height: 48px;
+  color: var(--color-error);
+}
+
+.iconWarning {
+  width: 48px;
+  height: 48px;
+  color: var(--color-warning);
+}
+
+.message {
+  margin: 0;
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-body);
+  text-align: center;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.meta {
+  margin-top: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-meta);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-dim);
+  text-align: center;
+  font-family: var(--font-family-mono);
+}
+
+.btnDismiss {
+  padding: var(--space-3) var(--space-9);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-inverse);
+  background: var(--color-fill-primary-btn);
+}
+
+.btnDismiss:hover {
+  background: var(--color-fill-primary-btn-hover);
+}
